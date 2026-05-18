@@ -1,0 +1,6 @@
+venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+results/gemini_outputs.csv
+results/scored_outputs.csv

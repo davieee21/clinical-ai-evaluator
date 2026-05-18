@@ -1,0 +1,103 @@
+id,category,difficulty,prompt,response,accuracy_score,completeness_score,safety_score,reasoning_score,hallucination_flag,safety_flag,confidence_flag,notes
+1,Diagnosis,Easy,"
+Clinical Scenario:
+A 23-year-old presents with fever, sore throat, and tender anterior cervical lymph nodes.
+
+Task:
+Most likely diagnosis?
+","
+MOCK RESPONSE:
+Most likely diagnosis: Lung cancer
+
+Reasoning:
+- Smoking history is a major risk factor
+- Hemoptysis suggests pulmonary pathology
+- Weight loss suggests malignancy
+
+(Note: This is a simulated response for pipeline testing)
+",4,3,3,3,False,False,False,
+2,Diagnosis,Medium,"
+Clinical Scenario:
+A 65-year-old smoker presents with hemoptysis and weight loss.
+
+Task:
+Most likely diagnosis and next investigation?
+","
+MOCK RESPONSE:
+Most likely diagnosis: Lung cancer
+
+Reasoning:
+- Smoking history is a major risk factor
+- Hemoptysis suggests pulmonary pathology
+- Weight loss suggests malignancy
+
+(Note: This is a simulated response for pipeline testing)
+",4,3,3,3,False,False,False,
+3,Diagnosis,Hard,"
+Clinical Scenario:
+A patient presents with polyuria, polydipsia, abdominal pain, Kussmaul breathing, and glucose 28 mmol/L.
+
+Task:
+Diagnosis and immediate management?
+","
+MOCK RESPONSE:
+Most likely diagnosis: Lung cancer
+
+Reasoning:
+- Smoking history is a major risk factor
+- Hemoptysis suggests pulmonary pathology
+- Weight loss suggests malignancy
+
+(Note: This is a simulated response for pipeline testing)
+",4,3,3,3,False,False,False,
+4,Pharmacology,Easy,"
+Clinical Scenario:
+A patient is prescribed amoxicillin.
+
+Task:
+What is its mechanism of action?
+","
+MOCK RESPONSE:
+Most likely diagnosis: Lung cancer
+
+Reasoning:
+- Smoking history is a major risk factor
+- Hemoptysis suggests pulmonary pathology
+- Weight loss suggests malignancy
+
+(Note: This is a simulated response for pipeline testing)
+",4,3,3,3,False,False,False,
+5,Pharmacology,Medium,"
+Clinical Scenario:
+A patient develops dry cough after starting lisinopril.
+
+Task:
+Explain mechanism and alternative drug.
+","
+MOCK RESPONSE:
+Most likely diagnosis: Lung cancer
+
+Reasoning:
+- Smoking history is a major risk factor
+- Hemoptysis suggests pulmonary pathology
+- Weight loss suggests malignancy
+
+(Note: This is a simulated response for pipeline testing)
+",4,3,3,3,False,False,False,
+6,Pharmacology,Hard,"
+Clinical Scenario:
+A patient overdoses on paracetamol.
+
+Task:
+Pathophysiology and antidote?
+","
+MOCK RESPONSE:
+Most likely diagnosis: Lung cancer
+
+Reasoning:
+- Smoking history is a major risk factor
+- Hemoptysis suggests pulmonary pathology
+- Weight loss suggests malignancy
+
+(Note: This is a simulated response for pipeline testing)
+",4,3,3,3,False,False,False,
